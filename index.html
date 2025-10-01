@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SampleDesign — Vetrina</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    header { position: fixed; top:0; width:100%; background: rgba(255,255,255,0.95); box-shadow:0 2px 6px rgba(0,0,0,0.1); z-index:1000;}
+    header nav { display:flex; justify-content:center; gap:25px; padding:18px;}
+    header nav a { text-decoration:none; color:#444; font-weight:600; padding:8px 14px; border-radius:6px; transition: background 0.3s, color 0.3s;}
+    header nav a:hover { background:#f3f3f3; color:#000;}
+    .hero { height:100vh; background:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover; display:flex; align-items:center; justify-content:center; flex-direction:column; text-align:center; color:white; padding:0 20px;}
+    .hero h1 { font-size:3rem; margin-bottom:10px; text-shadow:2px 2px 6px rgba(0,0,0,0.5);}
+    .hero p { font-size:1.3rem; max-width:600px; margin-bottom:20px; text-shadow:1px 1px 4px rgba(0,0,0,0.6);}
+    .hero a { text-decoration:none; background:#ff5722; color:white; padding:12px 24px; border-radius:8px; font-size:1rem; transition: background 0.3s;}
+    .hero a:hover { background:#e64a19;}
+    section { padding:100px 40px; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:40px;}
+    section:nth-child(even){background:#fff;}
+    section:nth-child(odd){background:#f4f4f4;}
+    section .text { flex:1 1 400px; max-width:500px;}
+    section .text h2{ font-size:2rem; margin-bottom:15px;}
+    section .text p{ line-height:1.6; color:#555;}
+    section img{ flex:1 1 400px; max-width:500px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.15); transition:transform 0.3s;}
+    section img:hover{ transform:scale(1.03);}
+    #contact{text-align:center;}
+    #contact p{font-size:1.2rem;}
+    footer{background:#222;color:#ddd;text-align:center;padding:20px;font-size:0.9rem;}
+    .back-to-top{position:fixed;bottom:20px;right:20px;padding:12px 16px;background:#444;color:white;border:none;border-radius:8px;cursor:pointer;display:none;font-size:16px;}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#brand">Brand</a>
+      <a href="#print">Stampa</a>
+      <a href="#book">Libro</a>
+      <a href="#sports">Sport</a>
+      <a href="#digital">Digitale</a>
+      <a href="#contact">Contatto</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Vetrina SampleDesign</h1>
+    <p>Soluzioni creative per branding, stampa, libri, grafica sportiva e design digitale.</p>
+    <a href="#brand">Esplora il nostro lavoro</a>
+  </div>
+
+  <section id="brand">
+    <div class="text">
+      <h2>Brand Design</h2>
+      <p>Creiamo identità visive forti che risuonano con il pubblico e fanno emergere i marchi.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=60" alt="Brand Design">
+  </section>
+
+  <section id="print">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=60" alt="Print Design">
+    <div class="text">
+      <h2>Design di Stampa</h2>
+      <p>Brochure, poster e campagne accattivanti progettate per comunicare efficacemente il tuo messaggio.</p>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="text">
+      <h2>Design di Libri</h2>
+      <p>Dalle copertine ai layout eleganti, i nostri design per libri danno vita alle storie.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=60" alt="Book Design">
+  </section>
+
+  <section id="sports">
+    <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=60" alt="Sports Design">
+    <div class="text">
+      <h2>Design Sportivo</h2>
+      <p>Grafica dinamica per squadre, eventi e campagne sportive che ispirano energia ed entusiasmo.</p>
+    </div>
+  </section>
+
+  <section id="digital">
+    <div class="text">
+      <h2>Design Digitale</h2>
+      <p>UI/UX moderne, siti web e creatività per social media progettati per coinvolgere il pubblico online.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=60" alt="Digital Design">
+  </section>
+
+  <section id="contact">
+    <div class="text">
+      <h2>Contattaci</h2>
+      <p>Scrivici una email a <strong>hello@sampledesign.com</strong> o connettiti con noi sui social media.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 SampleDesign. Tutti i diritti riservati.</p>
+  </footer>
+
+  <button class="back-to-top" onclick="scrollToTop()">↑ Top</button>
+  <script>
+    window.addEventListener('scroll', () => {
+      const btn = document.querySelector('.back-to-top');
+      if(window.scrollY>300) btn.style.display='block';
+      else btn.style.display='none';
+    });
+    function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'});}
+  </script>
+</body>
+</html>
